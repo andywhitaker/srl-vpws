@@ -4,9 +4,13 @@
 ![topology](images/topology.png)
 
 ## Lab Description
-This lab demonstrates an EVPN-MPLS VPWS Configuration on SR Linux. In this lab there are two routers: `srl1` and `srl2` with clients connected which are separated by a layer 3 router. The client ports are joined together using VPWS allowing both clients to behave as if directly connected.
+This lab demonstrates VPWS on SR Linux using EVPN-MPLS Segment Routing. In this lab there are two routers: `srl1` and `srl2` with clients connected which are separated by a layer 3 router. The client ports are joined together using VPWS allowing both clients to behave as if directly connected.
 
 One benefit of VPWS in EVPN is there is no need for mac learning or multiple route types. In an EVPN VPWS environment the type-1 EVPN routes are all that is needed for signaling which devices belong to the same circuit.
+
+> [!IMPORTANT]
+> VPWS requires specific hardware platform support. This lab is built using 7250 IXR-X1b devices which do require an SR Linux license file to boot in Containerlab. If you do not have a license file you may obtain one by reaching out to your Nokia Sales Engineer.
+
 
 ## Containerlab Deployment
 
