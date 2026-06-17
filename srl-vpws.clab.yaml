@@ -1,0 +1,33 @@
+name: srl-vpws
+prefix: ""
+
+topology:
+  kinds:
+    nokia_srlinux:
+      image: ghcr.io/nokia/srlinux:26.3.2
+      type: ixr-x1b
+      license: srl26-3.lic
+      startup-config: startup/__clabNodeName__.partial.srl.cfg
+
+  nodes:
+    srl1:
+      kind: nokia_srlinux
+    srl2:
+      kind: nokia_srlinux
+    core:
+      kind: nokia_srlinux
+    client1:
+      kind: linux
+      image: ghcr.io/srl-labs/network-multitool:latest
+      exec:
+        - ip address add 192.168.1.1/24 dev eth1
+    client2:
+      kind: linux
+      image: ghcr.io/srl-labs/network-multitool:latest
+      exec:
+        - ip address add 192.168.1.2/24 dev eth1
+  links:
+    - endpoints: [ "srl1:e1-1", "core:e1-1" ]
+    - endpoints: [ "core:e1-2", "srl2:e1-1" ]
+    - endpoints: [ "srl1:e1-2", "client1:eth1" ]
+    - endpoints: [ "srl2:e1-2", "client2:eth1" ]

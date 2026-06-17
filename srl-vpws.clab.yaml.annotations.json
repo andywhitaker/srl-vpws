@@ -1,0 +1,160 @@
+{
+  "freeTextAnnotations": [
+    {
+      "id": "freeText_1781675981614",
+      "text": "192.168.1.1",
+      "position": {
+        "x": 177.9173079269094,
+        "y": 528.8960067259134
+      },
+      "fontSize": 14,
+      "fontColor": "#00ccff",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1781675998375",
+      "text": "192.168.1.2",
+      "position": {
+        "x": 576.5507649191441,
+        "y": 528.8960067259134
+      },
+      "fontSize": 14,
+      "fontColor": "#00ccff",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1781676161919",
+      "text": "MPLS",
+      "position": {
+        "x": 399.21192663742755,
+        "y": 338.67357762885825
+      },
+      "fontSize": 14,
+      "fontColor": "#ffae00",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    },
+    {
+      "id": "freeText_1781676185655",
+      "text": "BGP-EVPN",
+      "position": {
+        "x": 381.7811861225579,
+        "y": 368.9879089590662
+      },
+      "fontSize": 14,
+      "fontColor": "#ff00a2",
+      "fontWeight": "normal",
+      "fontStyle": "normal",
+      "textDecoration": "none",
+      "textAlign": "left",
+      "fontFamily": "Arial"
+    }
+  ],
+  "freeShapeAnnotations": [
+    {
+      "id": "freeShape_1781676028826",
+      "shapeType": "line",
+      "position": {
+        "x": 302.48428343348957,
+        "y": 377.0628662660416
+      },
+      "endPosition": {
+        "x": 536,
+        "y": 377
+      },
+      "fillColor": "#7f7f7f",
+      "fillOpacity": 0.2,
+      "borderColor": "#ffae00",
+      "borderWidth": 3,
+      "borderStyle": "dashed",
+      "rotation": 0,
+      "lineStartArrow": true,
+      "lineEndArrow": true,
+      "lineArrowSize": 5,
+      "zIndex": -1
+    },
+    {
+      "id": "freeShape_1781676112817",
+      "shapeType": "line",
+      "position": {
+        "x": 281.48428343348957,
+        "y": 408.6635588841928
+      },
+      "endPosition": {
+        "x": 557,
+        "y": 409
+      },
+      "fillColor": "#7f7f7f",
+      "fillOpacity": 0.2,
+      "borderColor": "#ff00a2",
+      "borderWidth": 3,
+      "borderStyle": "dashed",
+      "rotation": 0,
+      "lineStartArrow": true,
+      "lineEndArrow": true,
+      "lineArrowSize": 5,
+      "zIndex": -1
+    }
+  ],
+  "trafficRateAnnotations": [],
+  "groupStyleAnnotations": [],
+  "networkNodeAnnotations": [],
+  "nodeAnnotations": [
+    {
+      "id": "srl1",
+      "interfacePattern": "e1-{n}",
+      "position": {
+        "x": 200,
+        "y": 360
+      }
+    },
+    {
+      "id": "srl2",
+      "interfacePattern": "e1-{n}",
+      "position": {
+        "x": 600,
+        "y": 360
+      }
+    },
+    {
+      "id": "core",
+      "interfacePattern": "e1-{n}",
+      "position": {
+        "x": 400,
+        "y": 280
+      }
+    },
+    {
+      "id": "client1",
+      "position": {
+        "x": 200,
+        "y": 480
+      },
+      "icon": "client",
+      "interfacePattern": "eth{n}"
+    },
+    {
+      "id": "client2",
+      "position": {
+        "x": 600,
+        "y": 480
+      },
+      "icon": "client",
+      "interfacePattern": "eth{n}"
+    }
+  ],
+  "edgeAnnotations": [],
+  "aliasEndpointAnnotations": [],
+  "viewerSettings": {}
+}
